@@ -3,7 +3,7 @@ office-part: Offertorium;
 mode: 6;
 initial-style: 0;
 book: Offertoriale Sive Versus Offertoriorum Cantus Gregoriani, 1935, p. 63;
-source: https://gregobase.selapa.net/download.php?format=gabc&elem=1&id=17769;
+source: https://gregobase.net/chant/17769/gabc?elem=1;
 %%
 (c4) <sp>V/</sp>. 1. Di(f)xit(gh) Mó(g)y(fg)ses(f) ad(d!ewf) pó(f)pu(fg!hvGFg)lum:(gf) (:)
 Bo(fg)no(f) á(fg/hg)ni(f)mo(fffddc) (,) es(d)tó(fd/fg/fgh)te(hjGFfd/fhggf) (:)

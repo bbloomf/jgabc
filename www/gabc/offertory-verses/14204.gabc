@@ -3,7 +3,7 @@ office-part: Offertorium;
 mode: 8;
 initial-style: 0;
 book: Offertoriale Sive Versus Offertoriorum Cantus Gregoriani, 1935, p. 26;
-source: https://gregobase.selapa.net/download.php?format=gabc&elem=1&id=14204;
+source: https://gregobase.net/chant/14204/gabc?elem=1;
 %%
 (c3) <sp>V/</sp>. 1. Quam(efe) ma(eb~)gni(e)fi(fh)cá(hhhi)ta(h) sunt(h) (;) ó(hj)pe(j)ra(i) tu(hg)a(hi//hhh/f!gwhGF) Dó(fe)mi(ef!gwhfg)ne:(fe) (:)
 ni(eh)mis(hhiv) pro(e)fún(e/hhhiv)dæ(ge) fac(h)tæ(h) sunt(hhhvFEf) (;) co(e)gi(ed)ta(e)ti(fh)ó(hg)nes(hhh/f!gwhGF) tu(e)æ.(e//efe/fefvEC) (::)

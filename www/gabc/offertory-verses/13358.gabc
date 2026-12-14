@@ -3,7 +3,7 @@ office-part: Offertorium;
 mode: 2;
 initial-style: 0;
 book: Offertoriale Sive Versus Offertoriorum Cantus Gregoriani, 1935, p. 178;
-source: https://gregobase.selapa.net/download.php?format=gabc&elem=1&id=13358;
+source: https://gregobase.net/chant/13358/gabc?elem=1;
 transcriber: Benjamin George;
 %%
 (f3) <sp>V/</sp>. Dó(f)mi(f)ne(fvEC) Je(e)su(e!fgf) Chris(ef)te,(f) (,) ju(ghi)dex(gfhvGFg) mor(gf~)tu(ef)ó(fggf)rum,(f) (;) u(e)na(g) spes(i) mor(ij~)tá(jlij)li(hvGFgf)um,(f) (;) qui(h) mó(i)ri(hg)ens(f) (,) mo(gh!ivHG)ri(f)én(ghf)ti(ef)um(f) con(f)do(hg)lu(hi)ís(i)ti(hg) in(f)tér(hvghf)i(ef)tum,(f) (:)

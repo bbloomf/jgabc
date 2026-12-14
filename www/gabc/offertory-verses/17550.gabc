@@ -3,7 +3,7 @@ office-part: Offertorium;
 mode: 2;
 initial-style: 0;
 book: Offertoriale Sive Versus Offertoriorum Cantus Gregoriani, 1935, p. 96;
-source: https://gregobase.selapa.net/download.php?format=gabc&elem=1&id=17550;
+source: https://gregobase.net/chant/17550/gabc?elem=1;
 %%
 (c3) <sp>V/</sp>. 1. Dó(hh)mi(hg)ne,(hhhf/hhf/hhvFEfe) (,) abs(ef)tra(fhFE)xís(f!hh/ih)ti(h) (,) ab(h) ín(hji)fe(hg)ris(hhh/fgf) (;) á(f)ni(fe)mam(f!gwhg/hg/hgg) me(fg!hvGFg)am:(gf) (:)
 sal(hi)vás(i)ti(f) me(hhh/ji/jhh/fgf) (;) a(fc) de(ef)scen(f)dén(hh)ti(ivHG)bus(fge) (;) in(ec) la(ef!hih/ihhhhvFEf!gwhhvGF)cum.(gf) (z0::c4)

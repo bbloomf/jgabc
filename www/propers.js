@@ -188,7 +188,7 @@ $(function(){
     }
     return
   }
-  var gregobaseUrlPrefix = 'https://gregobase.selapa.net/chant.php?id=';
+  var gregobaseUrlPrefix = 'https://gregobase.net/chant/';
   var $gradualeOptions = $('#selStyleGraduale>option').clone();
   var $alleluiaOptions = $('#selStyleAlleluia>option').clone();
   var NBSP = '\xA0';

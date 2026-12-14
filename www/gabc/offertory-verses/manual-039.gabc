@@ -3,7 +3,7 @@ office-part: Offertorium;
 mode: 8;
 initial-style: 0;
 book: Offertoriale Sive Versus Offertoriorum Cantus Gregoriani, 1935, p. 64;
-source: https://gregobase.selapa.net/download.php?format=gabc&elem=1&id=21011;
+source: https://gregobase.net/chant/21011/gabc?elem=1;
 transcriber: Benjamin Bloomfield (w/ ChatGPT);
 %%
 (c3) <sp>V/</sp>. 1. Hæc(dewfe/fvEDe) di(ef!gwhf/gvFEf)es,(fe) (;) quam(de) fe(e!fhg)cit(hhvGF!gwhGF) Dó(fe)mi(egwhfg)nus:(fe) (:)

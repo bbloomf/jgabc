@@ -3,7 +3,7 @@ office-part: Offertorium;
 mode: 1;
 initial-style: 0;
 book: Offertoriale Sive Versus Offertoriorum Cantus Gregoriani, 1935, p. 140;
-source: https://gregobase.selapa.net/download.php?format=gabc&elem=1&id=21020;
+source: https://gregobase.net/chant/21020/gabc?elem=1;
 transcriber: Benjamin Bloomfield (w/ ChatGPT);
 %%
 (c4) <sp>V/</sp>. 1. Be(dc)á(ixf!gw!hgh/giHG/gf;ixf!gw!hgh/giHG/gf,hj/jjj/kvJH)ti(h;) quo(h)rum(hg) re(f)mís(fh/jhj)sæ(g) sunt(fgFED/f;) in(d)i(ffe)qui(fhg/hvGF)tá(fgf)tes(f:) et(fd~) quo(fgf)rum(ghg~) tec(hvfh!jv)ta(g) sunt(fgFED/f) pec(d)cá(fvfff/gf/gff)ta.(dfDC/d) (::)

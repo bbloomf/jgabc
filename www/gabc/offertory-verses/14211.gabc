@@ -3,7 +3,7 @@ office-part: Offertorium;
 mode: 8;
 initial-style: 0;
 book: Offertoriale Sive Versus Offertoriorum Cantus Gregoriani, 1935, p. 13;
-source: https://gregobase.selapa.net/download.php?format=gabc&elem=1&id=14211;
+source: https://gregobase.net/chant/14211/gabc?elem=1;
 %%
 (c4) <sp>V/</sp>. 1. Quó(fg/hg/hhh/f/gg/fffvDC;cd/fffggf,ixggh/jjh/iig/hhfg;ixjjh/iig/hhfg;iygh!iwj/kjjvIHGgh)mo(g)do(g) in(d) me(dfe) fi(f)et(f) hoc,(fg/hhg) (:)
 quæ(j) vi(jji/jg/hfgij!kl)rum(jijh) (,) non(jk) co(ij)gnós(hih)co?(h) (:)
