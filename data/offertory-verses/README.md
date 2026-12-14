@@ -35,7 +35,7 @@ new runtime files land there when merging; newly added files may need moving.
 These branch notes do not modify or build the Cordova branch.
 
 `npm run download-offertory-verses` downloads the selected GregoBase scores from
-[source 32](https://gregobase.selapa.net/source.php?id=32). It writes only the
+[source 32](https://gregobase.net/source/32). It writes only the
 verses, their clefs, and the responses/cues printed with them to
 `gabc/offertory-verses/`. The opening offertory is never copied: the browser
 continues to load `gabc/<existing ID>.gabc`.

@@ -3,7 +3,7 @@ office-part: Offertorium;
 mode: 4;
 initial-style: 0;
 book: Offertoriale Sive Versus Offertoriorum Cantus Gregoriani, 1935, p. 55;
-source: https://gregobase.selapa.net/download.php?format=gabc&elem=1&id=15229;
+source: https://gregobase.net/chant/15229/gabc?elem=1;
 %%
 (c4) <sp>V/</sp>. 1. No(df!hv)tus(ixh/jjvHGh/giHGhffe) (;) in(fgffe) Ju(gh)dǽ(h/jjvHG)a(ixgiHGh) (;) De(e)us,(egf/gffe) (:)
 in(fffd) Is(egFE)ra(fff)el(f!ghG//D) (,) (ghffff/ghg) (;) ma(ijh/jggvFEf)gnum(fe) no(egFEfh)men(hg/jjjvHG) e(gfhvGFgvFE)jus,(ffffe) (:)

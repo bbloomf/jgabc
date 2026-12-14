@@ -90,7 +90,7 @@ function headerField(gabc, field) {
 function verseHeader(entry, mode, url, transcriber) {
   return `name: ${entry.name} — verses;\noffice-part: Offertorium;\nmode: ${mode};\ninitial-style: 0;\nbook: Offertoriale Sive Versus Offertoriorum Cantus Gregoriani, 1935, p. ${entry.page};\nsource: ${url};\n${transcriber ? 'transcriber: ' + transcriber + ';\n' : ''}%%\n`;
 }
-const downloadUrl = id => `https://gregobase.selapa.net/download.php?format=gabc&elem=1&id=${id}`;
+const downloadUrl = id => `https://gregobase.net/chant/${id}/gabc?elem=1`;
 
 async function main() {
   const args = process.argv.slice(2);

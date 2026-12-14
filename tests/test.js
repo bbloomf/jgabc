@@ -7,7 +7,7 @@ $(function(){
     $.get('../gabc/'+id+'.gabc',function(gabc){
       var result;
       if((result = decompileTest(gabc))) {
-        $div.append($('<a href="http://gregobase.selapa.net/chant.php?id=' + id + '">'+result+'</a><br/>'));
+        $div.append($('<a href="https://gregobase.net/chant/' + id + '">'+result+'</a><br/>'));
       }
       if(++i < ids.length) checkGabc(i);
     });

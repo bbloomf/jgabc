@@ -3,7 +3,7 @@ office-part: Offertorium;
 mode: 8;
 initial-style: 0;
 book: Offertoriale Sive Versus Offertoriorum Cantus Gregoriani, 1935, p. 112;
-source: https://gregobase.selapa.net/download.php?format=gabc&elem=1&id=21016;
+source: https://gregobase.net/chant/21016/gabc?elem=1;
 transcriber: Benjamin Bloomfield (w/ ChatGPT);
 %%
 (c3) <sp>V/</sp>. 1. In(h)clí(hi/ih)na(h) au(ii)rem(hi) tu(fiHG)am(g) (;) ad(hih/hg) pre(i/kkk)cem(ii) me(h)am,(gih)

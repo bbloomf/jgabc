@@ -1,6 +1,6 @@
 var items = document.getElementsByTagName('li');
 var regexParenthetic = /\(([^)]+)\)$/;
-var regexID = /^http:\/\/gregobase\.selapa\.net\/chant\.php\?id=(\d+)$/i;
+var regexID = /^https?:\/\/gregobase\.net\/chant\/(\d+)$/i;
 var introitus = {};
 
 for(i=4;i<items.length;++i){

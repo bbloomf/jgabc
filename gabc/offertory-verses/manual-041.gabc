@@ -3,7 +3,7 @@ office-part: Offertorium;
 mode: 4;
 initial-style: 0;
 book: Offertoriale Sive Versus Offertoriorum Cantus Gregoriani, 1935, p. 67;
-source: https://gregobase.selapa.net/download.php?format=gabc&elem=1&id=21012;
+source: https://gregobase.net/chant/21012/gabc?elem=1;
 transcriber: Benjamin Bloomfield (w/ ChatGPT);
 %%
 (c4) <sp>V/</sp>. 1. Qui(c) cus(d)tó(fgh)dit(egFE/hhg/hg/j/jh/igh) (;) ve(ef)ri(g)tá(hg/hj)tem(gf) (,) in(fffd/ge/gf/ghg) sǽ(e)cu(egff)lum:(fe) (:)

@@ -3,7 +3,7 @@ office-part: Offertorium;
 mode: 6;
 initial-style: 0;
 book: Offertoriale Sive Versus Offertoriorum Cantus Gregoriani, 1935, p. 74;
-source: https://gregobase.selapa.net/download.php?format=gabc&elem=1&id=21013;
+source: https://gregobase.net/chant/21013/gabc?elem=1;
 transcriber: Benjamin Bloomfield (w/ ChatGPT);
 %%
 (c4) <sp>V/</sp>. 1. Ad(h/jj/jk)jú(jk)va(jk) me,(jj) (,) Dó(jk/lkl)mi(j)ne,(jjj) (;) De(h/jjj)us(j) me(hj/kj/jvIH)us:(hjh/hg) (:)

@@ -1525,7 +1525,7 @@ if(typeof $=='function') $(function($) {
     }
     return null;
   }
-  var gregobaseUrlPrefix = 'http://gregobase.selapa.net/chant.php?id=';
+  var gregobaseUrlPrefix = 'https://gregobase.net/chant/';
   var gregorianBooksUrlPrefix = 'http://www.gregorianbooks.com/';
   var stopTone;
   var mouseUpTone = function() {

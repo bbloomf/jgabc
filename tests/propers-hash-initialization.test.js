@@ -61,7 +61,7 @@ function page(hash, { previousId, dayId } = {}) {
   context = vm.createContext({
     $, offertoryVerses, location: { hash }, sel: { offertorium: { id: previousId, style: 'full' } },
     selPropers: {}, ordinaryParts: [], lastHandledHash: undefined,
-    allowAddToHash: true, gregobaseUrlPrefix: 'https://gregobase.selapa.net/chant.php?id=',
+    allowAddToHash: true, gregobaseUrlPrefix: 'https://gregobase.net/chant/',
     setTimeout() {},
     // hashChanged also syncs the ad libitum extras, which these tests don't cover.
     syncAdLibExtras() {},
